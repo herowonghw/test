@@ -2,3 +2,4 @@ jackv8 g1
 jackv8 g2
 jackv8 g3 renewal
 jackv8 g4 phase2
+jackv8 smoke1
